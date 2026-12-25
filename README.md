@@ -148,6 +148,8 @@ Manual outdoor weather (`0.0°C / 70.0%`) with Low-E coated window (`factor=0.35
 
 ![Low-E Window Safe Screenshot](assets/03_manual_safe.png)
 
+> *Note: Documentation and execution screenshots were prepared with the assistance of Google Antigravity.*
+
 ---
 ---
 
@@ -293,3 +295,5 @@ OpenStreetMap으로 `치동고등학교`(`nx=62, ny=119`)를 검색한 뒤 기�
 실외 `0.0°C / 70.0%`, 실내 `20.0°C / 50.0%` 조건에서 로이(Low-E) 코팅 단열창(`0.35`)을 선택했을 때 `[안전]` 판정이 나오는 화면과 하단 재측정/종료 메뉴입니다 (`Td = 9.3°C`, `Tw = 13.0°C`, `Tw - Td = +3.7°C`).
 
 ![로이 창호 안전 판정 화면](assets/03_manual_safe.png)
+
+> *참고: 이 문서(README)와 실행 스크린샷 정리는 Google Antigravity의 도움을 받아 작성되었습니다.*
