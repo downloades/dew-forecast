@@ -10,6 +10,8 @@
 
 **Dew Forecast** (`교실 창문 결로 예측 및 환기 알림 프로그램`) is a Python CLI application designed to predict condensation risk on classroom windows and provide immediate ventilation guidance.
 
+> **Language Note:** This system's interactive CLI interface, prompts, analysis reports, and source code comments are built in **Korean (`한국어`)**, tailored for Korean classrooms and the Korea Meteorological Administration (KMA) grid system.
+
 By combining **real-time outdoor weather data** (via OpenStreetMap Nominatim + Korea Meteorological Administration API) with **indoor classroom temperature, humidity, and window insulation type**, the program calculates the **indoor dew point ($T_d$)** and **estimated window surface temperature ($T_w$)**, then classifies the risk into three levels (`[위험] Danger`, `[주의] Caution`, `[안전] Safe`) with Windows audio alerts.
 
 ---
@@ -154,6 +156,8 @@ Manual outdoor weather (`0.0°C / 70.0%`) with Low-E coated window (`factor=0.35
 ### 1. 프로젝트 개요
 
 **Dew Forecast (교실 창문 결로 예측 및 환기 알림 프로그램)**는 교실 창문의 결로 발생 위험도를 계산하고, 상황에 맞는 즉각적인 환기 행동 요령을 안내하는 Python CLI 프로그램입니다.
+
+> **언어 안내:** 이 시스템의 모든 CLI 메뉴, 입력 안내, 분석 리포트 출력 및 소스 코드 주석은 **한국어**로 제작되었습니다.
 
 **OpenStreetMap 위치 검색 + 기상청 초단기실황 실시간 API**로 가져온 실외 기상 데이터(또는 수동 입력 값)와 **교실 실내 온도·습도·창호 단열 계수**를 결합하여 **실내 이슬점($T_d$)**과 **창문 표면온도($T_w$)**를 계산합니다. 계산 결과를 바탕으로 `[위험]`, `[주의]`, `[안전]` 3단계 판정 리포트와 Windows 알림음을 제공합니다.
 
